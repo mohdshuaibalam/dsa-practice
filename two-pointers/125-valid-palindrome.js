@@ -18,4 +18,4 @@ var isPalindrome = function(s) {
     return true;
 };
 const result = isPalindrome(s);
-console.log(result);
+console.log(result); // Output: true
