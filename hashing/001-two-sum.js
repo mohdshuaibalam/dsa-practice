@@ -16,4 +16,4 @@ const twoSum = function (nums, target) {
 }
 
 const result = twoSum(nums, target);
-console.log(result);
+console.log(result); // Output: [0, 1]

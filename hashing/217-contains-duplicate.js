@@ -13,4 +13,4 @@ var containsDuplicate = function(nums) {
 };
 
 const result = containsDuplicate(nums);
-console.log(result);
+console.log(result); // Output: true

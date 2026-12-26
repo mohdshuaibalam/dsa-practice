@@ -19,4 +19,4 @@ function isAnagram(s, t) {
 }
 
 const result = isAnagram(s, t);
-console.log(result);
+console.log(result); // Output: true
